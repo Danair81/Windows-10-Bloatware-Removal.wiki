@@ -75,16 +75,13 @@ $apps = @(
     "Microsoft.ZuneVideo"
     "microsoft.windowscommunicationsapps"
     "Microsoft.MinecraftUWP"
-	"Microsoft.Advertising.Xaml"
-	"Microsoft.NetworkSpeedTest"
-	"Microsoft.WindowsFeedbackHub"
-	"Windows.ContactSupport"
-	"Windows.MiracastView"
-	"Windows.ContactSupport"
-	#"Microsoft.Windows.ContentDeliveryManager"
-	
-
-    # Threshold 2 apps
+    "Microsoft.Advertising.Xaml"
+    "Microsoft.NetworkSpeedTest"
+    "Microsoft.WindowsFeedbackHub"
+    "Windows.ContactSupport"
+    "Windows.MiracastView"
+    "Windows.ContactSupport"
+    #"Microsoft.Windows.ContentDeliveryManager"
     "Microsoft.CommsPhone"
     "Microsoft.ConnectivityStore"
     "Microsoft.Messaging"
@@ -92,15 +89,10 @@ $apps = @(
     "Microsoft.OneConnect"
     "Microsoft.WindowsFeedbackHub"
     "Microsoft.NetworkSpeedTest"
-
-
-    # Redstone apps
     "Microsoft.BingFoodAndDrink"
     "Microsoft.BingTravel"
     "Microsoft.BingHealthAndFitness"
     "Microsoft.WindowsReadingList"
-
-    # non-Microsoft
     "9E2F88E3.Twitter"
     "A278AB0D.MarchofEmpires"
     "PandoraMediaInc.29680B314EFC2"
@@ -123,10 +115,10 @@ $apps = @(
     "Facebook.Facebook"
     "flaregamesGmbH.RoyalRevolt2"
     "Playtika.CaesarsSlotsFreeCasino"
-	"D5EA27B7.Duolingo-LearnLanguagesforFree"
-	"46928bounde.EclipseManager"
+    "D5EA27B7.Duolingo-LearnLanguagesforFree"
+    "46928bounde.EclipseManager"
 
-    # apps which cannot be removed using Remove-AppxPackage
+    # apps which shouldn't be removed using Remove-AppxPackage
     #"Microsoft.BioEnrollment"
     #"Microsoft.MicrosoftEdge"
     #"Microsoft.Windows.Cortana"
@@ -134,12 +126,12 @@ $apps = @(
     #"Microsoft.XboxGameCallableUI"
     #"Microsoft.XboxIdentityProvider"
     #"Windows.ContactSupport"
-	#"Microsoft.WindowsStore"
-	#"Microsoft.WindowsCalculator"
-	#"Microsoft.Windows.Photos"
-	#"Microsoft.OneConnect"
-	#"Microsoft.FreshPaint"
-	#"Microsoft.MicrosoftStickyNotes"
+    #"Microsoft.WindowsStore"
+    #"Microsoft.WindowsCalculator"
+    #"Microsoft.Windows.Photos"
+    #"Microsoft.OneConnect"
+    #"Microsoft.FreshPaint"
+    #"Microsoft.MicrosoftStickyNotes"
 	
 	
 )
