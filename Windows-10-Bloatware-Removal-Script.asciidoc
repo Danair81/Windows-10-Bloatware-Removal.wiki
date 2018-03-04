@@ -81,7 +81,7 @@ $apps = @(
     "Windows.ContactSupport"
     "Windows.MiracastView"
     "Windows.ContactSupport"
-    #"Microsoft.Windows.ContentDeliveryManager"
+    "Microsoft.Windows.ContentDeliveryManager"
     "Microsoft.CommsPhone"
     "Microsoft.ConnectivityStore"
     "Microsoft.Messaging"
