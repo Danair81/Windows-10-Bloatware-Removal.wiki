@@ -51,7 +51,7 @@ do {} until (Elevate-Privileges SeTakeOwnershipPrivilege)
 
 echo "Uninstalling default apps"
 $apps = @(
-    # Default Windows 10 Apps
+    
     "Microsoft.MicrosoftPowerBIForWindows"
     "Microsoft.3DBuilder"
     "Microsoft.Appconnector"
