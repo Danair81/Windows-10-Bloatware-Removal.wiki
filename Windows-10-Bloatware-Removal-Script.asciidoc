@@ -32,9 +32,9 @@ exit
 Set-ExecutionPolicy RemoteSigned
 
 ##################################################################################
-#   Description:                                                                 #                                                                                                                                                                                 #
-# This script removes unwanted Apps that come with Windows. If you  do not want  #
-# to remove certain Apps comment out the corresponding lines below.              #
+#   Description:                                                                 #                                                                                                                                                                                 #                                                                                #
+# This script removes Apps that come with Windows 10. If you  do not want to     #
+# remove certain Apps comment Just comment them out below.                       #
 ##################################################################################
 #region Windows Apps
 #######################################################################################################################
